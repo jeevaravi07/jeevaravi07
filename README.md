@@ -1,4 +1,3 @@
-# 👋 Hi, I'm Jeeva R.
 
 <div align="center">
 
