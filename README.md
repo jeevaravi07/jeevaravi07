@@ -17,7 +17,7 @@
 
 <div align="center">
 
-### Hi, I'm Jeeva R. 👋
+###  I'm JEEVA R. 👋
 
 **Python Developer | AI & Machine Learning Engineer | Generative AI Developer | Full Stack Developer**
 
